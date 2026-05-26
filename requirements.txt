@@ -1,0 +1,4 @@
+deepagents>=0.4.12
+langchain-anthropic>=1.4.0
+tavily-python>=0.7.23
+python-dotenv>=1.2.2
